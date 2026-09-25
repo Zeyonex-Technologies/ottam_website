@@ -11,7 +11,7 @@ import Vehicles from './components/Vehicles';
 import LiveTracking from './components/LiveTracking';
 import Payment from './components/Payment';
 import RideHistory from './components/RideHistory';
-import WhyTascki from './components/WhyTascki';
+import WhyOttam from './components/WhyOttam';
 import Testimonials from './components/Testimonials';
 import DriverPartner from './components/DriverPartner';
 import AppDownload from './components/AppDownload';
@@ -34,13 +34,13 @@ function App() {
         {/* Road Highlight representing scroll depth */}
         <motion.div 
           style={{ height: taxiY }}
-          className="absolute top-0 left-1/2 -translate-x-1/2 w-0.5 bg-tascki-yellow"
+          className="absolute top-0 left-1/2 -translate-x-1/2 w-0.5 bg-ottam-yellow"
         />
         
         {/* Animated driving taxi */}
         <motion.div 
           style={{ top: taxiY }} 
-          className="absolute left-1/2 -translate-x-1/2 -mt-3 bg-tascki-yellow text-black p-1.5 rounded-full shadow-lg border border-amber-400/50 cursor-pointer"
+          className="absolute left-1/2 -translate-x-1/2 -mt-3 bg-ottam-yellow text-black p-1.5 rounded-full shadow-lg border border-amber-400/50 cursor-pointer"
           whileHover={{ scale: 1.15 }}
           title="Scroll Progress"
         >
@@ -58,7 +58,7 @@ function App() {
       <LiveTracking />
       <Payment />
       <RideHistory />
-      <WhyTascki />
+      <WhyOttam />
       <Testimonials />
       <DriverPartner />
       <AppDownload />

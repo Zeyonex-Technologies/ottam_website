@@ -4,7 +4,7 @@ import { ChevronDown } from 'lucide-react';
 
 const faqs = [
   {
-    question: "How do I book a ride with TASCKI?",
+    question: "How do I book a ride with OTTAM?",
     answer: "Simply open the app, enter your destination, choose your preferred vehicle type (Auto, Taxi, or 7-Seater), and tap 'Book'. A driver partner will be assigned to you instantly."
   },
   {
@@ -13,10 +13,10 @@ const faqs = [
   },
   {
     question: "What payment methods are accepted?",
-    answer: "We accept TASCKI Wallet, UPI, QR code scanning, and cash payments directly to the driver partner."
+    answer: "We accept OTTAM Wallet, UPI, QR code scanning, and cash payments directly to the driver partner."
   },
   {
-    question: "Are TASCKI drivers verified?",
+    question: "Are OTTAM drivers verified?",
     answer: "Yes, all our driver partners undergo a rigorous background check, license checks, and service training before they can accept rides on our platform."
   },
   {
@@ -35,7 +35,7 @@ const FAQ = () => {
           <div className="inline-block px-4 py-1.5 rounded-full bg-yellow-100 text-yellow-700 font-extrabold text-xs uppercase tracking-wider mb-4 font-mono">
             Help Center
           </div>
-          <h2 className="text-4xl md:text-5xl font-black mb-4 text-gray-900 tracking-tight">Frequently Asked <span className="text-tascki-yellow">Questions</span></h2>
+          <h2 className="text-4xl md:text-5xl font-black mb-4 text-gray-900 tracking-tight">Frequently Asked <span className="text-ottam-yellow">Questions</span></h2>
           <p className="text-gray-600 text-lg font-semibold leading-relaxed">Got questions? We've got answers.</p>
         </div>
 
@@ -70,7 +70,7 @@ const FAQ = () => {
                     <span className="font-extrabold text-base md:text-lg text-slate-900 tracking-wide">{faq.question}</span>
                   </div>
                   
-                  <div className={`p-2 rounded-full transition-colors ${isOpen ? 'bg-tascki-yellow text-slate-950' : 'bg-slate-50 text-slate-450 border border-slate-200/50'}`}>
+                  <div className={`p-2 rounded-full transition-colors ${isOpen ? 'bg-ottam-yellow text-slate-950' : 'bg-slate-50 text-slate-450 border border-slate-200/50'}`}>
                     <ChevronDown 
                       className={`transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`} 
                       size={18} 

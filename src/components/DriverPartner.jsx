@@ -6,7 +6,7 @@ const DriverPartner = () => {
   return (
     <section id="drive" className="py-24 relative bg-gray-50 border-y border-gray-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-tascki-yellow rounded-[2.5rem] overflow-hidden relative shadow-2xl border border-amber-400/30">
+        <div className="bg-ottam-yellow rounded-[2.5rem] overflow-hidden relative shadow-2xl border border-amber-400/30">
           {/* Background Grid Pattern */}
           <div className="absolute inset-0 opacity-[0.08]" style={{ backgroundImage: 'radial-gradient(#000 1.5px, transparent 1.5px)', backgroundSize: '24px 24px' }} />
           
@@ -18,7 +18,7 @@ const DriverPartner = () => {
               </div>
               
               <h2 className="text-4xl md:text-5xl font-black text-black leading-tight tracking-tight">
-                Drive with TASCKI
+                Drive with OTTAM
               </h2>
               
               <p className="text-black/80 text-lg font-bold leading-relaxed">
@@ -33,7 +33,7 @@ const DriverPartner = () => {
                 ].map((item, i) => (
                   <div key={i} className="flex items-center gap-4 text-slate-950 font-black text-base">
                     <div className="bg-slate-900 p-2.5 rounded-xl shadow-md border border-slate-950/20">
-                      <item.icon size={18} className="text-tascki-yellow stroke-[2.5]" />
+                      <item.icon size={18} className="text-ottam-yellow stroke-[2.5]" />
                     </div>
                     <span>{item.text}</span>
                   </div>
@@ -44,7 +44,7 @@ const DriverPartner = () => {
                 <motion.button 
                   whileHover={{ scale: 1.03, boxShadow: '0 12px 30px rgba(0,0,0,0.2)' }}
                   whileTap={{ scale: 0.97 }}
-                  className="bg-slate-900 text-tascki-yellow px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-widest flex items-center gap-2 cursor-pointer transition-all shadow-md font-mono"
+                  className="bg-slate-900 text-ottam-yellow px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-widest flex items-center gap-2 cursor-pointer transition-all shadow-md font-mono"
                 >
                   <span>Become a Driver Today</span>
                   <ArrowRight size={14} className="stroke-[3]" />
@@ -70,13 +70,13 @@ const DriverPartner = () => {
                 
                 {/* Floating telemetry dashboard stat on the driver photo */}
                 <div className="absolute bottom-6 right-6 bg-slate-900/95 backdrop-blur-md px-4.5 py-3 rounded-2xl border border-white/10 text-white z-20 shadow-2xl pointer-events-none select-none">
-                  <span className="text-[8px] text-tascki-yellow font-extrabold uppercase tracking-widest block font-mono mb-0.5">Guaranteed Payouts</span>
+                  <span className="text-[8px] text-ottam-yellow font-extrabold uppercase tracking-widest block font-mono mb-0.5">Guaranteed Payouts</span>
                   <span className="text-sm font-black tracking-wide uppercase">Earn up to ₹35,000/mo</span>
                 </div>
 
                 {/* Simulated pulsing headlights flashing toward the copy column */}
-                <div className="absolute top-[38%] left-[-35px] w-24 h-24 bg-tascki-yellow/40 rounded-full blur-xl headlight-glow pointer-events-none" />
-                <div className="absolute top-[52%] left-[-35px] w-24 h-24 bg-tascki-yellow/40 rounded-full blur-xl headlight-glow pointer-events-none" />
+                <div className="absolute top-[38%] left-[-35px] w-24 h-24 bg-ottam-yellow/40 rounded-full blur-xl headlight-glow pointer-events-none" />
+                <div className="absolute top-[52%] left-[-35px] w-24 h-24 bg-ottam-yellow/40 rounded-full blur-xl headlight-glow pointer-events-none" />
               </motion.div>
             </div>
           </div>

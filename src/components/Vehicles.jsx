@@ -53,7 +53,7 @@ const Vehicles = () => {
           <div className="inline-block px-4 py-1.5 rounded-full bg-yellow-100 text-yellow-700 font-extrabold text-xs uppercase tracking-wider mb-4 font-mono">
             Our Fleet
           </div>
-          <h2 className="text-4xl md:text-5xl font-black mb-4 text-gray-900 tracking-tight">Choose Your <span className="text-tascki-yellow">Ride</span></h2>
+          <h2 className="text-4xl md:text-5xl font-black mb-4 text-gray-900 tracking-tight">Choose Your <span className="text-ottam-yellow">Ride</span></h2>
           <p className="text-gray-600 max-w-2xl mx-auto text-lg font-semibold font-medium">A vehicle for every occasion, budget, and group size.</p>
         </div>
 
@@ -87,19 +87,19 @@ const Vehicles = () => {
                 {/* Tech specifications grid */}
                 <div className="grid grid-cols-2 gap-3 mb-6 bg-slate-900/60 p-3.5 rounded-2xl border border-white/10 backdrop-blur-md">
                   <div className="flex items-center gap-2 text-xs font-bold text-gray-200">
-                    <Users size={14} className="text-tascki-yellow shrink-0" />
+                    <Users size={14} className="text-ottam-yellow shrink-0" />
                     <span>{vehicle.capacity} Seats</span>
                   </div>
                   <div className="flex items-center gap-2 text-xs font-bold text-gray-200">
-                    <Briefcase size={14} className="text-tascki-yellow shrink-0" />
+                    <Briefcase size={14} className="text-ottam-yellow shrink-0" />
                     <span>{vehicle.luggage}</span>
                   </div>
                   <div className="flex items-center gap-2 text-xs font-bold text-gray-200">
-                    <Tag size={14} className="text-tascki-yellow shrink-0" />
+                    <Tag size={14} className="text-ottam-yellow shrink-0" />
                     <span>{vehicle.price}</span>
                   </div>
                   <div className="flex items-center gap-2 text-xs font-bold text-gray-200">
-                    <Clock size={14} className="text-tascki-yellow shrink-0" />
+                    <Clock size={14} className="text-ottam-yellow shrink-0" />
                     <span>{vehicle.eta} ETA</span>
                   </div>
                 </div>
@@ -119,7 +119,7 @@ const Vehicles = () => {
                   )}
                 </AnimatePresence>
 
-                <button className="w-full py-4 rounded-2xl bg-white text-black font-black uppercase tracking-wider text-xs hover:bg-tascki-yellow hover:scale-[1.02] active:scale-[0.98] transition-all shadow-md relative z-30">
+                <button className="w-full py-4 rounded-2xl bg-white text-black font-black uppercase tracking-wider text-xs hover:bg-ottam-yellow hover:scale-[1.02] active:scale-[0.98] transition-all shadow-md relative z-30">
                   Select {vehicle.name}
                 </button>
               </div>

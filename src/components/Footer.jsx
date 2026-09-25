@@ -1,5 +1,6 @@
 import React from 'react';
 import { Globe, Mail, Phone, MessageCircle, Car } from 'lucide-react';
+import ottamLogo from '../assets/ottam 3.png';
 
 const Footer = () => {
   return (
@@ -15,10 +16,10 @@ const Footer = () => {
         {/* The Highway Road */}
         <div className="absolute bottom-0 left-0 right-0 h-6 bg-gray-950 border-t border-gray-900 flex items-center overflow-hidden">
           {/* Dashed Center lane markings */}
-          <div className="w-full h-[1px] border-t border-dashed border-tascki-yellow/30 opacity-70" />
+          <div className="w-full h-[1px] border-t border-dashed border-ottam-yellow/30 opacity-70" />
           
           {/* Loop Taxi silhouette driving left-to-right */}
-          <div className="absolute top-1/2 -translate-y-1/2 drive-right-anim text-tascki-yellow">
+          <div className="absolute top-1/2 -translate-y-1/2 drive-right-anim text-ottam-yellow">
             <Car size={13} className="stroke-[2.5]" />
           </div>
 
@@ -35,16 +36,10 @@ const Footer = () => {
           <div className="space-y-6">
             <div className="flex items-center gap-2">
               <img 
-                src="/tascki%20logo.png" 
-                alt="TASCKI Logo" 
-                className="h-9 w-auto" 
-                onError={(e) => { 
-                  e.target.style.display = 'none'; 
-                  const h1 = e.target.parentNode?.querySelector('h1');
-                  if (h1) h1.style.display = 'block'; 
-                }} 
+                src={ottamLogo}
+                alt="OTTAM Logo" 
+                className="h-[46px] w-auto object-contain" 
               />
-              <h1 className="text-3xl font-black text-tascki-black tracking-tighter hidden">TASCKI</h1>
             </div>
             <p className="text-gray-500 text-sm leading-relaxed font-semibold">
               Ride smarter, not harder. The premier ride-hailing service offering Autos, Taxis, and 7-Seaters with transparent pricing and live tracking.
@@ -56,7 +51,7 @@ const Footer = () => {
                 { icon: Phone, href: '#' },
                 { icon: MessageCircle, href: '#' }
               ].map((item, index) => (
-                <a key={index} href={item.href} className="w-10 h-10 rounded-xl bg-gray-50 border border-gray-100 flex items-center justify-center text-gray-500 hover:bg-tascki-yellow hover:text-black transition-colors shadow-sm">
+                <a key={index} href={item.href} className="w-10 h-10 rounded-xl bg-gray-50 border border-gray-100 flex items-center justify-center text-gray-500 hover:bg-ottam-yellow hover:text-black transition-colors shadow-sm">
                   <item.icon size={16} className="stroke-[2.5]" />
                 </a>
               ))}
@@ -67,7 +62,7 @@ const Footer = () => {
             <h4 className="text-gray-900 font-extrabold mb-6 uppercase tracking-wider text-xs font-mono">Company</h4>
             <ul className="space-y-4">
               {['About Us', 'Careers', 'Blog', 'Press'].map((txt) => (
-                <li key={txt}><a href="#" className="text-gray-500 hover:text-tascki-yellow transition-colors font-extrabold text-sm">{txt}</a></li>
+                <li key={txt}><a href="#" className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm">{txt}</a></li>
               ))}
             </ul>
           </div>
@@ -76,7 +71,7 @@ const Footer = () => {
             <h4 className="text-gray-900 font-extrabold mb-6 uppercase tracking-wider text-xs font-mono">Products</h4>
             <ul className="space-y-4">
               {['Ride', 'Drive', 'Business', 'Airports'].map((txt) => (
-                <li key={txt}><a href="#" className="text-gray-500 hover:text-tascki-yellow transition-colors font-extrabold text-sm">{txt}</a></li>
+                <li key={txt}><a href="#" className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm">{txt}</a></li>
               ))}
             </ul>
           </div>
@@ -85,7 +80,7 @@ const Footer = () => {
             <h4 className="text-gray-900 font-extrabold mb-6 uppercase tracking-wider text-xs font-mono">Contact & Legal</h4>
             <ul className="space-y-4">
               {['Help Center', 'Terms of Service', 'Privacy Policy', 'Cookie Policy'].map((txt) => (
-                <li key={txt}><a href="#" className="text-gray-500 hover:text-tascki-yellow transition-colors font-extrabold text-sm">{txt}</a></li>
+                <li key={txt}><a href="#" className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm">{txt}</a></li>
               ))}
             </ul>
           </div>
@@ -93,9 +88,9 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-gray-200 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-extrabold text-gray-400">
-          <p>&copy; {new Date().getFullYear()} TASCKI Technologies Inc. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Zeyonex Technologies LLP. All rights reserved.</p>
           <div className="flex space-x-4">
-            <span>Made with <span className="text-tascki-yellow text-base animate-pulse">♥</span> for better rides</span>
+            <span>Made with <span className="text-ottam-yellow text-base animate-pulse">♥</span> for better rides</span>
           </div>
         </div>
       </div>

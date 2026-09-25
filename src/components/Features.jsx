@@ -51,7 +51,7 @@ const Features = () => {
           <div className="inline-block px-4 py-1.5 rounded-full bg-yellow-100 text-yellow-700 font-extrabold text-xs uppercase tracking-wider mb-4 font-mono">
             All-In-One Platform
           </div>
-          <h2 className="text-4xl md:text-5xl font-black mb-4 text-gray-900 tracking-tight">Premium <span className="text-tascki-yellow">Features</span></h2>
+          <h2 className="text-4xl md:text-5xl font-black mb-4 text-gray-900 tracking-tight">Premium <span className="text-ottam-yellow">Features</span></h2>
           <p className="text-gray-600 max-w-2xl mx-auto text-lg font-semibold">Everything you need for a perfect ride experience, packed into one powerful application.</p>
         </div>
 
@@ -71,10 +71,10 @@ const Features = () => {
               <div>
                 {/* Heading Category with Icon */}
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="bg-yellow-50 text-tascki-yellow p-3 rounded-2xl border border-yellow-100 shrink-0 group-hover:bg-tascki-yellow group-hover:text-black transition-colors duration-300">
+                  <div className="bg-yellow-50 text-ottam-yellow p-3 rounded-2xl border border-yellow-100 shrink-0 group-hover:bg-ottam-yellow group-hover:text-black transition-colors duration-300">
                     <cat.icon size={20} className="stroke-[2.5]" />
                   </div>
-                  <h3 className="text-lg font-black text-gray-900 tracking-wide leading-tight uppercase group-hover:text-tascki-yellow transition-colors">{cat.title}</h3>
+                  <h3 className="text-lg font-black text-gray-900 tracking-wide leading-tight uppercase group-hover:text-ottam-yellow transition-colors">{cat.title}</h3>
                 </div>
                 
                 <p className="text-xs text-gray-400 font-semibold mb-6 leading-relaxed border-b border-gray-50 pb-4">
@@ -85,7 +85,7 @@ const Features = () => {
                 <ul className="space-y-3">
                   {cat.features.map((feat, i) => (
                     <li key={i} className="flex items-center gap-2 text-xs font-bold text-gray-700">
-                      <span className="text-tascki-yellow flex-shrink-0">
+                      <span className="text-ottam-yellow flex-shrink-0">
                         <TireIcon />
                       </span>
                       <span>{feat}</span>
@@ -95,7 +95,7 @@ const Features = () => {
               </div>
 
               {/* Hover indicator link */}
-              <div className="mt-8 pt-4 border-t border-gray-50 flex items-center justify-between text-[10px] font-mono font-extrabold uppercase tracking-widest text-slate-400 group-hover:text-tascki-yellow transition-colors">
+              <div className="mt-8 pt-4 border-t border-gray-50 flex items-center justify-between text-[10px] font-mono font-extrabold uppercase tracking-widest text-slate-400 group-hover:text-ottam-yellow transition-colors">
                 <span>View Documentation</span>
                 <ArrowRight size={12} className="stroke-[3] group-hover:translate-x-1 transition-transform" />
               </div>

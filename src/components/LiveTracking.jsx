@@ -34,25 +34,25 @@ const LiveTracking = () => {
             className="relative"
           >
             {/* Ambient shadow glow */}
-            <div className="absolute inset-0 bg-tascki-yellow/5 rounded-[2.5rem] blur-[50px] pointer-events-none" />
+            <div className="absolute inset-0 bg-ottam-yellow/5 rounded-[2.5rem] blur-[50px] pointer-events-none" />
             
             {/* Dashboard Box */}
             <div className="bg-white rounded-[2.5rem] p-6 border border-slate-200/60 shadow-2xl relative overflow-hidden bg-gradient-to-br from-white via-white to-slate-50/50">
               {/* Header Chevron pattern */}
-              <div className="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-tascki-yellow via-yellow-400 to-tascki-yellow" />
+              <div className="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-ottam-yellow via-yellow-400 to-ottam-yellow" />
               
               {/* Driver Card */}
               <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-8 relative z-10 border-b border-slate-100 pb-6">
                 <div className="flex items-center gap-4">
                   <div className="relative">
-                    <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&q=80" alt="Driver" className="w-16 h-16 rounded-full border-4 border-tascki-yellow object-cover shadow-md" />
+                    <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&q=80" alt="Driver" className="w-16 h-16 rounded-full border-4 border-ottam-yellow object-cover shadow-md" />
                     <div className="absolute -bottom-1 -right-1 bg-green-500 text-white p-1 rounded-full border-2 border-white shadow-sm animate-pulse">
                       <div className="w-1.5 h-1.5 rounded-full bg-white" />
                     </div>
                   </div>
                   <div>
                     <h4 className="text-xl font-black text-gray-900 tracking-wide uppercase">Raj Kumar</h4>
-                    <p className="text-tascki-yellow font-extrabold text-[10px] tracking-wider font-mono">MH 12 AB 3456 • Auto Rickshaw</p>
+                    <p className="text-ottam-yellow font-extrabold text-[10px] tracking-wider font-mono">MH 12 AB 3456 • Auto Rickshaw</p>
                   </div>
                 </div>
                 <div className="w-full sm:w-auto flex justify-between sm:justify-start items-center sm:ml-auto">
@@ -68,7 +68,7 @@ const LiveTracking = () => {
                 {/* Simulated Live Speedometer */}
                 <div className="bg-slate-900 text-white rounded-3xl p-5 border border-white/5 shadow-lg flex flex-col justify-between h-32 relative overflow-hidden group">
                   <div className="flex items-center gap-2 text-slate-400 font-extrabold uppercase text-[9px] tracking-widest font-mono">
-                    <Gauge size={16} className="text-tascki-yellow stroke-[2.5]" /> 
+                    <Gauge size={16} className="text-ottam-yellow stroke-[2.5]" /> 
                     <span>Live Speed</span>
                   </div>
                   <div className="text-3xl sm:text-4xl font-black text-white font-mono flex items-baseline">
@@ -83,7 +83,7 @@ const LiveTracking = () => {
                 {/* Live ETA */}
                 <div className="bg-slate-50 rounded-3xl p-5 border border-slate-200/50 shadow-md flex flex-col justify-between h-32 relative overflow-hidden group">
                   <div className="flex items-center gap-2 text-slate-500 font-extrabold uppercase text-[9px] tracking-widest font-mono">
-                    <Clock size={16} className="text-tascki-yellow stroke-[2.5]" /> 
+                    <Clock size={16} className="text-ottam-yellow stroke-[2.5]" /> 
                     <span>ETA Remaining</span>
                   </div>
                   <div className="text-3xl sm:text-4xl font-black text-slate-950 font-mono flex items-baseline">
@@ -99,7 +99,7 @@ const LiveTracking = () => {
                 <div className="bg-slate-50 border border-slate-200/50 rounded-3xl p-5 col-span-2 flex flex-col justify-between shadow-md relative overflow-hidden">
                   <div className="flex justify-between items-center mb-2">
                     <div className="flex items-center gap-2 text-slate-500 font-extrabold uppercase text-[9px] tracking-widest font-mono">
-                      <MapPin size={16} className="text-tascki-yellow stroke-[2.5]" /> 
+                      <MapPin size={16} className="text-ottam-yellow stroke-[2.5]" /> 
                       <span>Distance Left</span>
                     </div>
                     <span className="text-xs font-black text-slate-950 font-mono">1.2 km</span>
@@ -111,7 +111,7 @@ const LiveTracking = () => {
                       initial={{ width: "20%" }}
                       animate={{ width: "80%" }}
                       transition={{ duration: 10, repeat: Infinity, ease: 'linear' }}
-                      className="h-full bg-gradient-to-r from-tascki-yellow to-amber-500 rounded-full relative" 
+                      className="h-full bg-gradient-to-r from-ottam-yellow to-amber-500 rounded-full relative" 
                     >
                       <div className="absolute inset-0 bg-[linear-gradient(45deg,rgba(255,255,255,0.15)_25%,transparent_25%,transparent_50%,rgba(255,255,255,0.15)_50%,rgba(255,255,255,0.15)_75%,transparent_75%,transparent)] bg-[size:10px_10px]" />
                     </motion.div>
@@ -139,7 +139,7 @@ const LiveTracking = () => {
             
             <h2 className="text-4xl md:text-5xl font-black leading-tight text-gray-900 tracking-tight">
               Know exactly where<br />
-              <span className="text-tascki-yellow relative inline-block">your ride is.<span className="absolute bottom-1 left-0 w-full h-[6px] bg-black/5 -z-10 rounded-full" /></span>
+              <span className="text-ottam-yellow relative inline-block">your ride is.<span className="absolute bottom-1 left-0 w-full h-[6px] bg-black/5 -z-10 rounded-full" /></span>
             </h2>
             
             <p className="text-gray-600 text-lg leading-relaxed font-semibold">
@@ -154,7 +154,7 @@ const LiveTracking = () => {
               ].map((item, i) => (
                 <div key={i} className="flex items-center gap-3 bg-slate-50 hover:bg-slate-100/80 p-4 rounded-2xl border border-slate-200/40 transition-colors shadow-sm">
                   <div className="w-8 h-8 rounded-full bg-yellow-50 flex items-center justify-center shrink-0 border border-yellow-100">
-                    <item.icon className="w-4 h-4 text-tascki-yellow stroke-[2.5]" />
+                    <item.icon className="w-4 h-4 text-ottam-yellow stroke-[2.5]" />
                   </div>
                   <span className="text-gray-700 font-extrabold text-sm tracking-wide">{item.text}</span>
                 </div>

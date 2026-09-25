@@ -6,7 +6,7 @@ const testimonials = [
   {
     name: 'Priya Sharma',
     role: 'Daily Commuter',
-    content: 'TASCKI has completely changed my daily commute. The app is super fast, and the drivers are always polite. The flat pricing is a game-changer.',
+    content: 'OTTAM has completely changed my daily commute. The app is super fast, and the drivers are always polite. The flat pricing is a game-changer.',
     img: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80',
     rating: 5,
     rotate: -1.5
@@ -22,7 +22,7 @@ const testimonials = [
   {
     name: 'Anjali Desai',
     role: 'Student',
-    content: 'The auto booking feature is what I use the most. It\'s affordable and the drivers arrive within minutes. TASCKI is the most reliable app out there.',
+    content: 'The auto booking feature is what I use the most. It\'s affordable and the drivers arrive within minutes. OTTAM is the most reliable app out there.',
     img: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80',
     rating: 5,
     rotate: -1
@@ -40,7 +40,7 @@ const Testimonials = () => {
           <div className="inline-block px-4 py-1.5 rounded-full bg-yellow-100 text-yellow-700 font-extrabold text-xs uppercase tracking-wider mb-4 font-mono">
             Testimonials
           </div>
-          <h2 className="text-4xl md:text-5xl font-black mb-4 text-gray-900 tracking-tight">Loved by <span className="text-tascki-yellow">Thousands</span></h2>
+          <h2 className="text-4xl md:text-5xl font-black mb-4 text-gray-900 tracking-tight">Loved by <span className="text-ottam-yellow">Thousands</span></h2>
           <p className="text-gray-600 max-w-2xl mx-auto text-lg font-semibold leading-relaxed">Hear what our passengers have to say about their rides.</p>
         </div>
 
@@ -62,14 +62,14 @@ const Testimonials = () => {
               className="bg-white p-8 rounded-[2.5rem] border border-slate-200/60 shadow-lg relative flex flex-col justify-between cursor-pointer transition-all duration-300"
             >
               {/* Backseat review window frame design */}
-              <div className="absolute top-6 right-6 text-tascki-yellow/20">
+              <div className="absolute top-6 right-6 text-ottam-yellow/20">
                 <MessageSquare size={48} className="stroke-[2.5]" />
               </div>
 
               <div>
                 <div className="flex items-center gap-1 mb-6 relative z-10">
                   {[...Array(testi.rating)].map((_, i) => (
-                    <Star key={i} size={16} className="fill-tascki-yellow text-tascki-yellow stroke-[2.5]" />
+                    <Star key={i} size={16} className="fill-ottam-yellow text-ottam-yellow stroke-[2.5]" />
                   ))}
                 </div>
                 

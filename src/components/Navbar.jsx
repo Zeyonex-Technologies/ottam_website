@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
+import ottamLogo from '../assets/ottam_3-removebg-preview.png';
 
 // Custom Animated Hamburger Icon Lines morphing to X (Black colored for contrast on yellow navbar)
 const HamburgerIcon = ({ isOpen }) => {
@@ -81,8 +82,8 @@ const Navbar = () => {
         transition={{ duration: 0.6, type: 'spring' }}
         className={`fixed z-50 transition-all duration-500 left-0 right-0 mx-auto rounded-full flex items-center justify-between ${
           scrolled
-            ? 'top-4 w-[90%] max-w-5xl bg-tascki-yellow/95 backdrop-blur-lg border border-amber-400/40 shadow-[0_12px_40px_rgba(255,192,0,0.25)] px-6 h-16'
-            : 'top-6 w-[94%] max-w-7xl bg-tascki-yellow border border-amber-300/30 shadow-[0_8px_32px_rgba(255,192,0,0.15)] px-8 h-20'
+            ? 'top-4 w-[90%] max-w-5xl bg-ottam-yellow/95 backdrop-blur-lg border border-amber-400/40 shadow-[0_12px_40px_rgba(255,192,0,0.25)] px-6 h-16'
+            : 'top-6 w-[94%] max-w-7xl bg-ottam-yellow border border-amber-300/30 shadow-[0_8px_32px_rgba(255,192,0,0.15)] px-8 h-20'
         }`}
       >
         {/* Glow Ribbon Strip on Scroll (White-glow on Yellow navbar) */}
@@ -97,21 +98,13 @@ const Navbar = () => {
           whileTap={{ scale: 0.97 }}
           className="flex-shrink-0 flex items-center gap-2 cursor-pointer relative z-50"
         >
-          <div className="relative">
+          <div className="relative flex items-center">
             <img 
-              src="/tascki%20logo.png" 
-              alt="TASCKI Logo" 
-              className={`w-auto transition-all duration-500 ${scrolled ? 'h-8' : 'h-10'}`} 
-              onError={(e) => { 
-                e.target.style.display = 'none'; 
-                const h1 = e.target.closest('a')?.querySelector('h1');
-                if (h1) h1.style.display = 'block';
-              }} 
+              src={ottamLogo}
+              alt="OTTAM Logo" 
+              className={`object-contain transition-all duration-500 ${scrolled ? 'w-[95px] md:w-[120px]' : 'w-[110px] md:w-[140px]'}`}
             />
-            {/* Decorative logo pulse glow */}
-            <div className="absolute inset-0 bg-black/5 blur-md rounded-full -z-0" />
           </div>
-          <h1 className="text-3xl font-extrabold text-tascki-black tracking-tighter hidden">TASCKI</h1>
         </motion.a>
         
         {/* Desktop Navigation Links with Sliding Pill Background */}
@@ -177,7 +170,7 @@ const Navbar = () => {
               hover: { scale: 1.05, boxShadow: '0 8px 20px rgba(0, 0, 0, 0.2)' },
               tap: { scale: 0.95 }
             }}
-            className="sheen-effect bg-black text-tascki-yellow px-6 py-2.5 rounded-full font-bold text-sm shadow-md transition-all duration-300 flex items-center gap-1.5 cursor-pointer"
+            className="sheen-effect bg-black text-ottam-yellow px-6 py-2.5 rounded-full font-bold text-sm shadow-md transition-all duration-300 flex items-center gap-1.5 cursor-pointer"
           >
             <span>Sign up</span>
             <motion.span
@@ -212,7 +205,7 @@ const Navbar = () => {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.3, ease: 'easeInOut' }}
-            className={`fixed z-40 left-0 right-0 mx-auto w-[92%] rounded-3xl bg-tascki-yellow/98 backdrop-blur-xl border border-amber-400/40 p-6 shadow-2xl flex flex-col gap-6 md:hidden ${
+            className={`fixed z-40 left-0 right-0 mx-auto w-[92%] rounded-3xl bg-ottam-yellow/98 backdrop-blur-xl border border-amber-400/40 p-6 shadow-2xl flex flex-col gap-6 md:hidden ${
               scrolled ? 'top-22' : 'top-28'
             }`}
           >
@@ -249,7 +242,7 @@ const Navbar = () => {
               </motion.button>
               <motion.button 
                 onClick={() => setIsOpen(false)}
-                className="w-full text-center bg-black text-tascki-yellow font-extrabold text-lg py-4 rounded-2xl shadow-md hover:shadow-lg transition-all"
+                className="w-full text-center bg-black text-ottam-yellow font-extrabold text-lg py-4 rounded-2xl shadow-md hover:shadow-lg transition-all"
               >
                 Sign up
               </motion.button>

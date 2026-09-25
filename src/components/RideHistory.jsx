@@ -24,7 +24,7 @@ const MiniCarAnimation = () => {
           transition={{ duration: 1.8, ease: 'easeInOut' }}
           className="absolute -mt-2 z-10"
         >
-          <Car size={11} className="text-tascki-yellow rotate-90 stroke-[2.5]" />
+          <Car size={11} className="text-ottam-yellow rotate-90 stroke-[2.5]" />
         </motion.div>
       </div>
       <div className="w-2 h-2 rounded-full bg-red-500 shrink-0" />
@@ -36,7 +36,7 @@ const RideHistory = () => {
   return (
     <section className="py-24 relative overflow-hidden bg-gradient-to-b from-white to-slate-50">
       {/* Background radial glow */}
-      <div className="absolute top-1/2 right-0 w-[500px] h-[500px] bg-tascki-yellow/5 blur-[120px] rounded-full pointer-events-none -translate-y-1/2" />
+      <div className="absolute top-1/2 right-0 w-[500px] h-[500px] bg-ottam-yellow/5 blur-[120px] rounded-full pointer-events-none -translate-y-1/2" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-16 items-center">
@@ -55,14 +55,14 @@ const RideHistory = () => {
             
             <h2 className="text-4xl md:text-5xl font-black leading-tight text-gray-900 tracking-tight">
               All your journeys,<br />
-              <span className="text-tascki-yellow relative inline-block">in one place.<span className="absolute bottom-1 left-0 w-full h-[6px] bg-black/5 -z-10 rounded-full" /></span>
+              <span className="text-ottam-yellow relative inline-block">in one place.<span className="absolute bottom-1 left-0 w-full h-[6px] bg-black/5 -z-10 rounded-full" /></span>
             </h2>
             
             <p className="text-gray-600 text-lg leading-relaxed font-semibold">
               Keep track of all your past rides, access detailed digital receipts, and rate your driver partners. Everything is securely stored in your personal passenger dashboard.
             </p>
             
-            <button className="flex items-center gap-2 bg-black text-tascki-yellow px-8 py-4 rounded-2xl font-black text-sm hover:bg-gray-900 hover:scale-103 transition-all shadow-lg cursor-pointer">
+            <button className="flex items-center gap-2 bg-black text-ottam-yellow px-8 py-4 rounded-2xl font-black text-sm hover:bg-gray-900 hover:scale-103 transition-all shadow-lg cursor-pointer">
               <span>View Full History</span> 
               <ArrowRight size={18} className="stroke-[3]" />
             </button>
@@ -76,10 +76,10 @@ const RideHistory = () => {
             transition={{ duration: 0.8 }}
             className="bg-white rounded-[2.5rem] p-6 border border-slate-200/60 shadow-2xl relative"
           >
-            <div className="absolute top-0 right-0 w-32 h-32 bg-tascki-yellow/10 blur-[40px] rounded-full pointer-events-none" />
+            <div className="absolute top-0 right-0 w-32 h-32 bg-ottam-yellow/10 blur-[40px] rounded-full pointer-events-none" />
             
             <div className="flex items-center gap-3 mb-6 border-b border-slate-100 pb-4">
-              <div className="bg-tascki-yellow p-3 rounded-2xl text-slate-950 border border-amber-400/20 shadow-md">
+              <div className="bg-ottam-yellow p-3 rounded-2xl text-slate-950 border border-amber-400/20 shadow-md">
                 <History className="stroke-[2.5]" size={20} />
               </div>
               <h3 className="text-xl font-black text-slate-950 uppercase tracking-wide">Recent Rides</h3>
@@ -97,7 +97,7 @@ const RideHistory = () => {
                       <p className="font-black text-slate-950 text-xl font-mono leading-none">{ride.fare}</p>
                       <div className="flex items-center gap-1 justify-end mt-1.5">
                         {[...Array(5)].map((_, i) => (
-                          <Star key={i} size={11} className={i < ride.rating ? "fill-tascki-yellow text-tascki-yellow" : "fill-gray-200 text-gray-200"} />
+                          <Star key={i} size={11} className={i < ride.rating ? "fill-ottam-yellow text-ottam-yellow" : "fill-gray-200 text-gray-200"} />
                         ))}
                       </div>
                     </div>

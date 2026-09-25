@@ -8,8 +8,8 @@ const AnimatedTaxiBrake = () => {
       {/* HUD Header */}
       <div className="flex justify-between items-center text-[10px] font-mono font-extrabold text-slate-400 uppercase tracking-widest">
         <span>Dispatch Telemetry Simulator</span>
-        <span className="text-tascki-yellow flex items-center gap-1.5 animate-pulse">
-          <span className="w-1.5 h-1.5 rounded-full bg-tascki-yellow" /> System Online
+        <span className="text-ottam-yellow flex items-center gap-1.5 animate-pulse">
+          <span className="w-1.5 h-1.5 rounded-full bg-ottam-yellow" /> System Online
         </span>
       </div>
 
@@ -37,8 +37,8 @@ const AnimatedTaxiBrake = () => {
         className="absolute bottom-6 left-0 flex flex-col items-center z-10"
       >
         {/* Taxi Cabin Vector */}
-        <div className="bg-tascki-yellow text-slate-950 px-4 py-2 rounded-2xl border-2 border-slate-950 font-black flex items-center gap-1.5 shadow-lg relative">
-          <div className="absolute -top-2.5 left-1/2 -translate-x-1/2 bg-slate-950 text-[8px] font-bold text-tascki-yellow px-1.5 py-0.5 rounded border border-tascki-yellow">
+        <div className="bg-ottam-yellow text-slate-950 px-4 py-2 rounded-2xl border-2 border-slate-950 font-black flex items-center gap-1.5 shadow-lg relative">
+          <div className="absolute -top-2.5 left-1/2 -translate-x-1/2 bg-slate-950 text-[8px] font-bold text-ottam-yellow px-1.5 py-0.5 rounded border border-ottam-yellow">
             TAXI
           </div>
           <Car size={18} className="stroke-[2.5]" />
@@ -100,16 +100,16 @@ const About = () => {
             transition={{ duration: 0.8 }}
           >
             <div className="inline-block px-4 py-1.5 rounded-full bg-yellow-100 text-yellow-700 font-extrabold text-xs uppercase tracking-wider mb-6 font-mono">
-              ABOUT TASCKI
+              ABOUT OTTAM
             </div>
             
             <h2 className="text-4xl md:text-5xl font-black mb-6 leading-tight text-gray-900 tracking-tight">
               Built for Modern <br />
-              <span className="text-tascki-yellow">Transportation</span>
+              <span className="text-ottam-yellow">Transportation</span>
             </h2>
             
             <p className="text-gray-600 text-base mb-8 leading-relaxed font-semibold">
-              TASCKI is revolutionizing local commuting. We blend advanced dispatch matching tech with verified local drivers to deliver lightning-fast, highly secure booking experiences.
+              OTTAM is revolutionizing local commuting. We blend advanced dispatch matching tech with verified local drivers to deliver lightning-fast, highly secure booking experiences.
             </p>
             
             {/* Features lists */}
@@ -121,7 +121,7 @@ const About = () => {
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-4 p-4 rounded-2xl border border-slate-200/50 bg-slate-50/50 hover:border-amber-400/40 transition-all hover:bg-white hover:shadow-lg hover:shadow-slate-100/50">
                   <div className="bg-white p-3 rounded-xl shadow-sm shrink-0 border border-slate-150">
-                    <item.icon className="text-tascki-yellow stroke-[2.5]" size={20} />
+                    <item.icon className="text-ottam-yellow stroke-[2.5]" size={20} />
                   </div>
                   <div>
                     <h3 className="font-black text-gray-900 mb-1 text-base tracking-wide">{item.title}</h3>
@@ -134,7 +134,7 @@ const About = () => {
             {/* Viewport Triggered Taxi Brake Animation */}
             <AnimatedTaxiBrake />
             
-            <button className="mt-8 flex items-center gap-2 text-tascki-yellow font-black hover:gap-4 transition-all uppercase tracking-widest text-xs font-mono">
+            <button className="mt-8 flex items-center gap-2 text-ottam-yellow font-black hover:gap-4 transition-all uppercase tracking-widest text-xs font-mono">
               <span>Learn more about our technology</span> 
               <ArrowRight size={16} className="stroke-[3]" />
             </button>
@@ -148,7 +148,7 @@ const About = () => {
             transition={{ duration: 0.8 }}
             className="relative"
           >
-            <div className="absolute inset-0 bg-tascki-yellow/10 blur-[100px] rounded-full pointer-events-none" />
+            <div className="absolute inset-0 bg-ottam-yellow/10 blur-[100px] rounded-full pointer-events-none" />
             
             <div className="relative glassmorphism rounded-[2.5rem] p-8 border border-white/60 shadow-2xl bg-white/40">
               <div className="grid grid-cols-2 gap-4">
@@ -156,7 +156,7 @@ const About = () => {
                   <div className="bg-gray-100 rounded-3xl h-40 overflow-hidden relative group shadow-lg border border-white">
                     <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&q=80" alt="Taxi" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
                   </div>
-                  <div className="bg-slate-900 text-tascki-yellow rounded-[2rem] h-32 p-5 flex flex-col justify-between shadow-xl relative border border-white/5">
+                  <div className="bg-slate-900 text-ottam-yellow rounded-[2rem] h-32 p-5 flex flex-col justify-between shadow-xl relative border border-white/5">
                     <span className="font-black text-xl leading-tight">Smart<br/>Matching</span>
                     <span className="text-slate-400 font-extrabold text-[10px] uppercase tracking-widest font-mono">AI Dispatch</span>
                   </div>

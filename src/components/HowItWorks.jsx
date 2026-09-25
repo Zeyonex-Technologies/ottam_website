@@ -33,7 +33,7 @@ const HowItWorks = () => {
           <div className="inline-block px-4 py-1.5 rounded-full bg-yellow-100 text-yellow-700 font-extrabold text-xs uppercase tracking-wider mb-4 font-mono">
             Step-By-Step
           </div>
-          <h2 className="text-4xl md:text-5xl font-black mb-4 text-gray-900 tracking-tight">How <span className="text-tascki-yellow">TASCKI</span> Works</h2>
+          <h2 className="text-4xl md:text-5xl font-black mb-4 text-gray-900 tracking-tight">How <span className="text-ottam-yellow">OTTAM</span> Works</h2>
           <p className="text-gray-600 max-w-2xl mx-auto text-lg font-semibold">Your journey begins with just a few simple taps.</p>
         </div>
 
@@ -41,19 +41,19 @@ const HowItWorks = () => {
           {/* Highway timeline divider for desktop */}
           <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-6 bg-slate-950 transform -translate-x-1/2 rounded-full border border-white/5 shadow-2xl overflow-hidden">
             {/* Dashed Road Lanes */}
-            <div className="w-full h-full border-l border-dashed border-tascki-yellow/40 mx-auto w-0.5 opacity-80" />
+            <div className="w-full h-full border-l border-dashed border-ottam-yellow/40 mx-auto w-0.5 opacity-80" />
             
             {/* Highlighted active route road with glowing shadow */}
             <motion.div 
               style={{ height: taxiY }}
-              className="absolute top-0 left-0 right-0 bg-tascki-yellow/30 shadow-[0_0_12px_rgba(255,192,0,0.5)] pointer-events-none"
+              className="absolute top-0 left-0 right-0 bg-ottam-yellow/30 shadow-[0_0_12px_rgba(255,192,0,0.5)] pointer-events-none"
             />
           </div>
 
           {/* Driving Taxi along scroll path */}
           <motion.div 
             style={{ top: taxiY }}
-            className="hidden md:flex absolute left-1/2 -translate-x-1/2 -mt-4 w-9 h-9 rounded-full bg-tascki-yellow border-2 border-slate-950 items-center justify-center shadow-[0_4px_15px_rgba(255,192,0,0.6)] z-20 cursor-pointer"
+            className="hidden md:flex absolute left-1/2 -translate-x-1/2 -mt-4 w-9 h-9 rounded-full bg-ottam-yellow border-2 border-slate-950 items-center justify-center shadow-[0_4px_15px_rgba(255,192,0,0.6)] z-20 cursor-pointer"
           >
             <Car size={16} className="text-slate-950 rotate-180 stroke-[2.5]" />
           </motion.div>
@@ -73,7 +73,7 @@ const HowItWorks = () => {
                       index % 2 === 0 ? 'md:text-left text-left' : 'md:text-right text-left'
                     }`}
                   >
-                    <span className="text-tascki-yellow text-7xl font-black opacity-[0.09] absolute top-4 right-6 pointer-events-none select-none font-mono">
+                    <span className="text-ottam-yellow text-7xl font-black opacity-[0.09] absolute top-4 right-6 pointer-events-none select-none font-mono">
                       {step.num}
                     </span>
                     
@@ -89,7 +89,7 @@ const HowItWorks = () => {
                 
                 {/* Visual highway sign node in the center */}
                 <div className="hidden md:flex justify-center items-center w-12 h-12 relative z-10">
-                  <div className="w-5 h-5 bg-slate-950 rounded-full border-4 border-tascki-yellow shadow-[0_0_8px_#ffc000]" />
+                  <div className="w-5 h-5 bg-slate-950 rounded-full border-4 border-ottam-yellow shadow-[0_0_8px_#ffc000]" />
                 </div>
                 
                 {/* Spacer side column */}

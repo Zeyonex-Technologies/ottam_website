@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Wallet, Banknote, QrCode, CreditCard, ChevronRight, Check } from 'lucide-react';
 
 const paymentMethods = [
-  { id: 'wallet', title: 'TASCKI Wallet', icon: Wallet, desc: 'Add money for seamless 1-tap booking.', color: 'bg-black text-tascki-yellow' },
+  { id: 'wallet', title: 'OTTAM Wallet', icon: Wallet, desc: 'Add money for seamless 1-tap booking.', color: 'bg-black text-ottam-yellow' },
   { id: 'upi', title: 'UPI AutoPay', icon: CreditCard, desc: 'Pay instantly from linked bank apps.', color: 'bg-[#0b0f19] text-white border border-white/10' },
   { id: 'qr', title: 'Scan QR Code', icon: QrCode, desc: 'Scan driver\'s QR directly in vehicle.', color: 'bg-white text-black border border-gray-200' },
   { id: 'cash', title: 'Cash on Ride', icon: Banknote, desc: 'Pay physical cash upon trip completion.', color: 'bg-amber-100 text-amber-800' },
@@ -14,14 +14,14 @@ const Payment = () => {
 
   return (
     <section className="py-24 relative overflow-hidden bg-gradient-to-b from-slate-50 to-white border-y border-slate-200/60">
-      <div className="absolute top-1/2 left-0 w-96 h-96 bg-tascki-yellow/10 blur-[120px] rounded-full pointer-events-none -translate-y-1/2" />
+      <div className="absolute top-1/2 left-0 w-96 h-96 bg-ottam-yellow/10 blur-[120px] rounded-full pointer-events-none -translate-y-1/2" />
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-16">
           <div className="inline-block px-4 py-1.5 rounded-full bg-yellow-100 text-yellow-700 font-extrabold text-xs uppercase tracking-wider mb-4 font-mono">
             Payment Methods
           </div>
-          <h2 className="text-4xl md:text-5xl font-black mb-4 text-gray-900 tracking-tight">Pay <span className="text-tascki-yellow">Your Way</span></h2>
+          <h2 className="text-4xl md:text-5xl font-black mb-4 text-gray-900 tracking-tight">Pay <span className="text-ottam-yellow">Your Way</span></h2>
           <p className="text-gray-600 max-w-2xl mx-auto text-lg font-semibold">Secure, instant, and flexible payment channels designed for your comfort.</p>
         </div>
 
@@ -50,7 +50,7 @@ const Payment = () => {
                 {/* Receipt Content */}
                 <div className="space-y-4 font-mono text-xs text-slate-800">
                   <div className="text-center border-b border-dashed border-slate-200 pb-4">
-                    <h3 className="font-black text-sm tracking-widest text-slate-900">TASCKI TICKET</h3>
+                    <h3 className="font-black text-sm tracking-widest text-slate-900">OTTAM TICKET</h3>
                     <p className="text-[10px] text-slate-400 font-bold uppercase tracking-wider mt-1 font-mono">DATE: 2026-06-15 • TIME: 10:35</p>
                   </div>
 
@@ -71,7 +71,7 @@ const Payment = () => {
 
                   <div className="border-t border-dashed border-slate-200 pt-4 flex justify-between items-baseline font-black text-sm text-slate-900">
                     <span>TOTAL CHARGE</span>
-                    <span className="text-lg text-tascki-yellow font-black bg-slate-900 px-3 py-1 rounded-xl shadow-md">₹134.00</span>
+                    <span className="text-lg text-ottam-yellow font-black bg-slate-900 px-3 py-1 rounded-xl shadow-md">₹134.00</span>
                   </div>
 
                   {/* High-fidelity Barcode Visual */}
@@ -112,20 +112,20 @@ const Payment = () => {
                     whileTap={{ scale: 0.99 }}
                     className={`p-5 rounded-[2rem] cursor-pointer flex items-center justify-between transition-all duration-300 relative overflow-hidden ${
                       isSelected
-                        ? 'bg-slate-900 text-white shadow-2xl border-l-8 border-tascki-yellow border-y border-r border-white/5'
+                        ? 'bg-slate-900 text-white shadow-2xl border-l-8 border-ottam-yellow border-y border-r border-white/5'
                         : 'bg-white hover:bg-slate-50/50 text-slate-800 border border-slate-200/60 shadow-md'
                     }`}
                   >
                     <div className="flex items-center gap-4 relative z-10">
                       <div className={`w-12 h-12 rounded-2xl flex items-center justify-center shrink-0 border transition-all ${
                         isSelected 
-                          ? 'bg-tascki-yellow text-slate-950 border-amber-400/40 shadow-[0_4px_12px_rgba(255,192,0,0.3)]' 
+                          ? 'bg-ottam-yellow text-slate-950 border-amber-400/40 shadow-[0_4px_12px_rgba(255,192,0,0.3)]' 
                           : 'bg-slate-50 text-slate-900 border-slate-200/50'
                       }`}>
                         <method.icon size={22} className="stroke-[2.5]" />
                       </div>
                       <div>
-                        <h4 className="font-black text-base tracking-wide uppercase leading-tight group-hover:text-tascki-yellow">{method.title}</h4>
+                        <h4 className="font-black text-base tracking-wide uppercase leading-tight group-hover:text-ottam-yellow">{method.title}</h4>
                         <p className={`text-xs font-semibold leading-relaxed mt-0.5 ${isSelected ? 'text-slate-400' : 'text-slate-500'}`}>
                           {method.desc}
                         </p>
@@ -134,7 +134,7 @@ const Payment = () => {
                     
                     <div className="relative z-10 shrink-0">
                       {isSelected ? (
-                        <div className="w-6 h-6 rounded-full bg-tascki-yellow text-slate-950 flex items-center justify-center shadow-md">
+                        <div className="w-6 h-6 rounded-full bg-ottam-yellow text-slate-950 flex items-center justify-center shadow-md">
                           <Check size={14} className="stroke-[3]" />
                         </div>
                       ) : (

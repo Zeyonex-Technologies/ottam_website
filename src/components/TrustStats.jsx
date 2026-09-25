@@ -69,11 +69,11 @@ const SpeedometerDial = ({ percent }) => {
         transition={{ duration: 1.8, ease: 'easeOut', delay: 0.2 }}
         style={{ transformOrigin: 'bottom center' }}
       >
-        <div className="w-1 h-3.5 bg-tascki-yellow rounded-t-full shadow-[0_-2px_6px_rgba(255,192,0,0.8)]" />
+        <div className="w-1 h-3.5 bg-ottam-yellow rounded-t-full shadow-[0_-2px_6px_rgba(255,192,0,0.8)]" />
       </motion.div>
       
       {/* Center cap */}
-      <div className="w-4 h-4 bg-tascki-yellow border-2 border-slate-900 rounded-full absolute -bottom-2 z-10 shadow-md" />
+      <div className="w-4 h-4 bg-ottam-yellow border-2 border-slate-900 rounded-full absolute -bottom-2 z-10 shadow-md" />
     </div>
   );
 };
@@ -100,7 +100,7 @@ const TrustStats = () => {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="bg-white p-6 rounded-[2rem] border border-slate-200/60 shadow-lg shadow-slate-100/50 hover:shadow-2xl hover:shadow-tascki-yellow/10 hover:border-amber-400/40 transition-all duration-300 flex flex-col justify-between text-center relative group overflow-hidden"
+              className="bg-white p-6 rounded-[2rem] border border-slate-200/60 shadow-lg shadow-slate-100/50 hover:shadow-2xl hover:shadow-ottam-yellow/10 hover:border-amber-400/40 transition-all duration-300 flex flex-col justify-between text-center relative group overflow-hidden"
             >
               {/* Dashboard dial visual */}
               <SpeedometerDial percent={stat.percent} />
@@ -117,7 +117,7 @@ const TrustStats = () => {
               </div>
 
               {/* Background amber subtle card highlight on hover */}
-              <div className="absolute inset-0 bg-tascki-yellow/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+              <div className="absolute inset-0 bg-ottam-yellow/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
             </motion.div>
           ))}
         </div>

@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "tascki-ride",
+    "site": "ottam-ride",
     "public": "dist",
     "ignore": [
       "firebase.json",

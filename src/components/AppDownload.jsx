@@ -16,7 +16,7 @@ const AppDownload = () => {
   return (
     <section className="py-24 relative overflow-hidden bg-white">
       {/* Background radial glow */}
-      <div className="absolute top-1/2 right-1/4 w-[500px] h-[500px] bg-tascki-yellow/10 blur-[150px] rounded-full pointer-events-none -translate-y-1/2" />
+      <div className="absolute top-1/2 right-1/4 w-[500px] h-[500px] bg-ottam-yellow/10 blur-[150px] rounded-full pointer-events-none -translate-y-1/2" />
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid md:grid-cols-2 gap-16 items-center">
@@ -35,7 +35,7 @@ const AppDownload = () => {
             
             <h2 className="text-4xl md:text-6xl font-black mb-6 leading-tight text-gray-900 tracking-tight">
               Get the <br />
-              <span className="text-tascki-yellow relative inline-block">TASCKI App<span className="absolute bottom-1.5 left-0 w-full h-[6px] bg-black/5 -z-10 rounded-full" /></span>
+              <span className="text-ottam-yellow relative inline-block">OTTAM App<span className="absolute bottom-1.5 left-0 w-full h-[6px] bg-black/5 -z-10 rounded-full" /></span>
             </h2>
             
             <p className="text-gray-600 text-lg leading-relaxed font-semibold">
@@ -58,7 +58,7 @@ const AppDownload = () => {
                 </svg>
                 <div className="text-left">
                   <p className="text-[10px] text-gray-400 font-bold font-mono">GET IT ON</p>
-                  <p className="text-sm font-black text-tascki-yellow uppercase tracking-wide">Google Play</p>
+                  <p className="text-sm font-black text-ottam-yellow uppercase tracking-wide">Google Play</p>
                 </div>
               </motion.button>
               
@@ -73,7 +73,7 @@ const AppDownload = () => {
                 </svg>
                 <div className="text-left">
                   <p className="text-[10px] text-gray-400 font-bold font-mono">DOWNLOAD ON THE</p>
-                  <p className="text-sm font-black text-tascki-yellow uppercase tracking-wide">App Store</p>
+                  <p className="text-sm font-black text-ottam-yellow uppercase tracking-wide">App Store</p>
                 </div>
               </motion.button>
             </div>
@@ -109,13 +109,13 @@ const AppDownload = () => {
                       <div className="space-y-6">
                         <div className="flex justify-between items-center mt-2">
                           <h3 className="text-lg font-black text-white uppercase tracking-wider">Where to?</h3>
-                          <div className="w-8 h-8 rounded-full bg-tascki-yellow text-slate-950 flex items-center justify-center font-black text-xs shadow-md border border-amber-400/20">
+                          <div className="w-8 h-8 rounded-full bg-ottam-yellow text-slate-950 flex items-center justify-center font-black text-xs shadow-md border border-amber-400/20">
                             ME
                           </div>
                         </div>
                         
                         <div className="bg-slate-900/50 backdrop-blur-md rounded-2xl p-3 border border-white/10 shadow-inner flex items-center gap-3">
-                          <Search className="w-4 h-4 text-tascki-yellow" />
+                          <Search className="w-4 h-4 text-ottam-yellow" />
                           <span className="text-slate-400 font-bold text-xs uppercase tracking-wider">Enter destination...</span>
                         </div>
                       </div>
@@ -126,7 +126,7 @@ const AppDownload = () => {
                           { title: 'Corporate Tech Park', desc: '8.5 km away' }
                         ].map((loc, i) => (
                           <div key={i} className="flex items-center gap-3 bg-slate-900/40 p-3.5 rounded-[1.5rem] border border-white/5 shadow-sm">
-                            <div className="w-7 h-7 rounded-lg bg-tascki-yellow/15 flex items-center justify-center text-tascki-yellow border border-yellow-400/10">
+                            <div className="w-7 h-7 rounded-lg bg-ottam-yellow/15 flex items-center justify-center text-ottam-yellow border border-yellow-400/10">
                               <Navigation className="w-3.5 h-3.5 stroke-[2.5]" />
                             </div>
                             <div>
@@ -151,9 +151,9 @@ const AppDownload = () => {
                     >
                       {/* Pulsing circular search radar */}
                       <div className="relative flex items-center justify-center w-36 h-36">
-                        <span className="absolute inline-flex h-full w-full rounded-full bg-tascki-yellow/10 animate-ping" />
-                        <span className="absolute inline-flex h-2/3 w-2/3 rounded-full bg-tascki-yellow/20 animate-pulse" />
-                        <div className="w-16 h-16 rounded-full bg-tascki-yellow text-slate-950 flex items-center justify-center shadow-lg relative z-10 border-2 border-slate-950 shadow-[0_0_20px_rgba(255,192,0,0.5)]">
+                        <span className="absolute inline-flex h-full w-full rounded-full bg-ottam-yellow/10 animate-ping" />
+                        <span className="absolute inline-flex h-2/3 w-2/3 rounded-full bg-ottam-yellow/20 animate-pulse" />
+                        <div className="w-16 h-16 rounded-full bg-ottam-yellow text-slate-950 flex items-center justify-center shadow-lg relative z-10 border-2 border-slate-950 shadow-[0_0_20px_rgba(255,192,0,0.5)]">
                           <Car size={26} className="stroke-[2.5] animate-bounce" />
                         </div>
                       </div>
@@ -188,12 +188,12 @@ const AppDownload = () => {
                       {/* Driver Card overlay */}
                       <div className="bg-slate-900/50 border border-white/10 p-3.5 rounded-[1.5rem] space-y-3 shadow-2xl backdrop-blur-md">
                         <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 rounded-full bg-tascki-yellow text-slate-950 flex items-center justify-center shrink-0 border border-slate-950 shadow-md font-black text-xs">
+                          <div className="w-10 h-10 rounded-full bg-ottam-yellow text-slate-950 flex items-center justify-center shrink-0 border border-slate-950 shadow-md font-black text-xs">
                             RK
                           </div>
                           <div>
                             <p className="text-xs font-black text-white uppercase">Raj Kumar</p>
-                            <p className="text-[9px] text-tascki-yellow font-extrabold uppercase tracking-widest font-mono">Auto Rickshaw • MH-12</p>
+                            <p className="text-[9px] text-ottam-yellow font-extrabold uppercase tracking-widest font-mono">Auto Rickshaw • MH-12</p>
                           </div>
                         </div>
                         <div className="flex justify-between items-center text-[9px] font-bold text-slate-400 font-mono border-t border-white/5 pt-2.5">
