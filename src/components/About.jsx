@@ -154,7 +154,7 @@ const About = () => {
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-4 pt-8">
                   <div className="bg-gray-100 rounded-3xl h-40 overflow-hidden relative group shadow-lg border border-white">
-                    <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&q=80" alt="Taxi" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+                    <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=500&q=75" alt="Taxi" loading="lazy" decoding="async" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
                   </div>
                   <div className="bg-slate-900 text-ottam-yellow rounded-[2rem] h-32 p-5 flex flex-col justify-between shadow-xl relative border border-white/5">
                     <span className="font-black text-xl leading-tight">Smart<br/>Matching</span>
@@ -167,7 +167,7 @@ const About = () => {
                     <span className="text-slate-500 text-[10px] font-extrabold uppercase tracking-widest font-mono">Support Core</span>
                   </div>
                   <div className="bg-gray-100 rounded-3xl h-48 overflow-hidden relative group shadow-lg border border-white">
-                    <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&q=80" alt="Driving" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+                    <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=500&q=75" alt="Driving" loading="lazy" decoding="async" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
                   </div>
                 </div>
               </div>

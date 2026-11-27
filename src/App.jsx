@@ -1,70 +1,71 @@
-import React from 'react';
-import { motion, useScroll, useTransform } from 'framer-motion';
-import { Car } from 'lucide-react';
+import React, { lazy, Suspense, useEffect } from 'react';
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import TrustStats from './components/TrustStats';
-import About from './components/About';
-import Features from './components/Features';
-import HowItWorks from './components/HowItWorks';
-import Vehicles from './components/Vehicles';
-import LiveTracking from './components/LiveTracking';
-import Payment from './components/Payment';
-import RideHistory from './components/RideHistory';
-import WhyOttam from './components/WhyOttam';
-import Testimonials from './components/Testimonials';
-import DriverPartner from './components/DriverPartner';
-import AppDownload from './components/AppDownload';
-import FAQ from './components/FAQ';
 import Footer from './components/Footer';
 
+// Lazy loaded page components for optimal load performance
+const HomePage = lazy(() => import('./pages/HomePage'));
+const ServicesPage = lazy(() => import('./pages/ServicesPage'));
+const HowItWorksPage = lazy(() => import('./pages/HowItWorksPage'));
+const DriversPage = lazy(() => import('./pages/DriversPage'));
+const AboutPage = lazy(() => import('./pages/AboutPage'));
+const ContactPage = lazy(() => import('./pages/ContactPage'));
+const FAQPage = lazy(() => import('./pages/FAQPage'));
+const TermsAndConditions = lazy(() => import('./pages/TermsAndConditions'));
+const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
+const CookiePolicy = lazy(() => import('./pages/CookiePolicy'));
+const HelpCenter = lazy(() => import('./pages/HelpCenter'));
+
+// Scroll to top automatically whenever the route changes
+const ScrollToTop = () => {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, [pathname]);
+  return null;
+};
+
+// Fallback loader preserving layout background
+const PageLoader = () => (
+  <div className="min-h-screen bg-white flex items-center justify-center">
+    <div className="w-8 h-8 rounded-full border-4 border-amber-200 border-t-ottam-yellow animate-spin" />
+  </div>
+);
+
 function App() {
-  const { scrollYProgress } = useScroll();
-  
-  // Transform scroll progress to vertical position (from 0% to 100%)
-  const taxiY = useTransform(scrollYProgress, [0, 1], ['0%', '100%']);
-
   return (
-    <div className="bg-white min-h-screen text-gray-900 font-sans relative">
-      {/* Global Scroll-Road HUD Indicator */}
-      <div className="hidden lg:block fixed left-6 top-28 bottom-28 w-4 z-40">
-        {/* Dashed Road Track */}
-        <div className="absolute inset-y-0 left-1/2 -translate-x-1/2 w-0.5 border-l-2 border-dashed border-gray-300" />
-        
-        {/* Road Highlight representing scroll depth */}
-        <motion.div 
-          style={{ height: taxiY }}
-          className="absolute top-0 left-1/2 -translate-x-1/2 w-0.5 bg-ottam-yellow"
-        />
-        
-        {/* Animated driving taxi */}
-        <motion.div 
-          style={{ top: taxiY }} 
-          className="absolute left-1/2 -translate-x-1/2 -mt-3 bg-ottam-yellow text-black p-1.5 rounded-full shadow-lg border border-amber-400/50 cursor-pointer"
-          whileHover={{ scale: 1.15 }}
-          title="Scroll Progress"
-        >
-          <Car size={16} className="rotate-90" />
-        </motion.div>
-      </div>
+    <BrowserRouter>
+      <ScrollToTop />
+      <div className="bg-white min-h-screen text-gray-900 font-sans relative flex flex-col justify-between">
+        <Navbar />
 
-      <Navbar />
-      <Hero />
-      <TrustStats />
-      <About />
-      <Features />
-      <HowItWorks />
-      <Vehicles />
-      <LiveTracking />
-      <Payment />
-      <RideHistory />
-      <WhyOttam />
-      <Testimonials />
-      <DriverPartner />
-      <AppDownload />
-      <FAQ />
-      <Footer />
-    </div>
+        <main className="flex-grow">
+          <Suspense fallback={<PageLoader />}>
+            <Routes>
+              {/* Main Suggested Pages */}
+              <Route path="/" element={<HomePage />} />
+              <Route path="/services" element={<ServicesPage />} />
+              <Route path="/how-it-works" element={<HowItWorksPage />} />
+              <Route path="/drivers" element={<DriversPage />} />
+              <Route path="/about" element={<AboutPage />} />
+              <Route path="/contact" element={<ContactPage />} />
+              <Route path="/faq" element={<FAQPage />} />
+
+              {/* Legal & Support Pages */}
+              <Route path="/terms-of-service" element={<TermsAndConditions />} />
+              <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+              <Route path="/cookie-policy" element={<CookiePolicy />} />
+              <Route path="/help-center" element={<HelpCenter />} />
+
+              {/* Fallback to Home */}
+              <Route path="*" element={<HomePage />} />
+            </Routes>
+          </Suspense>
+        </main>
+
+        <Footer />
+      </div>
+    </BrowserRouter>
   );
 }
 

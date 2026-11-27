@@ -10,6 +10,15 @@
 
 body {
   @apply bg-white text-gray-900 font-sans antialiased overflow-x-hidden;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Enable hardware acceleration and reduce jank on animated transforms */
+.hardware-accelerated {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  will-change: transform;
 }
 
 h1, h2, h3, h4, h5, h6 {

@@ -7,7 +7,7 @@ const testimonials = [
     name: 'Priya Sharma',
     role: 'Daily Commuter',
     content: 'OTTAM has completely changed my daily commute. The app is super fast, and the drivers are always polite. The flat pricing is a game-changer.',
-    img: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80',
+    img: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=75',
     rating: 5,
     rotate: -1.5
   },
@@ -15,7 +15,7 @@ const testimonials = [
     name: 'Rahul Verma',
     role: 'Business Traveler',
     content: 'I frequently use the 7-Seater option for my team. The vehicles are always clean, and the live tracking helps us coordinate perfectly. Highly recommended!',
-    img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80',
+    img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=75',
     rating: 5,
     rotate: 1
   },
@@ -23,7 +23,7 @@ const testimonials = [
     name: 'Anjali Desai',
     role: 'Student',
     content: 'The auto booking feature is what I use the most. It\'s affordable and the drivers arrive within minutes. OTTAM is the most reliable app out there.',
-    img: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80',
+    img: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=75',
     rating: 5,
     rotate: -1
   }
@@ -79,7 +79,7 @@ const Testimonials = () => {
               </div>
 
               <div className="flex items-center gap-4 mt-auto border-t border-slate-100 pt-4">
-                <img src={testi.img} alt={testi.name} className="w-14 h-14 rounded-full object-cover border-4 border-yellow-100 shadow-md shrink-0" />
+                <img src={testi.img} alt={testi.name} loading="lazy" decoding="async" className="w-14 h-14 rounded-full object-cover border-4 border-yellow-100 shadow-md shrink-0" />
                 <div>
                   <h4 className="font-black text-slate-950 text-base">{testi.name}</h4>
                   <p className="text-xs text-slate-400 font-extrabold uppercase tracking-widest font-mono">{testi.role}</p>

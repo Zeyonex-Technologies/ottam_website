@@ -1,6 +1,9 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Users, Briefcase, Tag, Clock } from 'lucide-react';
+import autoImg from '../assets/auto.jpg';
+import taxiImg from '../assets/taxi.jpg';
+import sevenSeaterImg from '../assets/seven_seater.jpg';
 
 const TireTracks = () => (
   <svg className="w-full h-6 absolute bottom-12 left-0 right-0 opacity-40 text-black pointer-events-none" viewBox="0 0 100 10" preserveAspectRatio="none">
@@ -17,7 +20,7 @@ const vehicles = [
   {
     name: 'Auto Rickshaw',
     desc: 'Quick and affordable for short local trips.',
-    img: 'https://images.unsplash.com/photo-1590494490196-84d4da9d073d?auto=format&fit=crop&q=80',
+    img: autoImg,
     capacity: '3',
     luggage: '1 Handbag',
     price: '₹12/km',
@@ -26,7 +29,7 @@ const vehicles = [
   {
     name: 'Taxi Sedan',
     desc: 'Comfortable air-conditioned sedans for daily commutes.',
-    img: 'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&q=80',
+    img: taxiImg,
     capacity: '4',
     luggage: '2 Bags',
     price: '₹18/km',
@@ -35,7 +38,7 @@ const vehicles = [
   {
     name: '7-Seater SUV',
     desc: 'Spacious multi-row vehicles for family or group travel.',
-    img: 'https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&q=80',
+    img: sevenSeaterImg,
     capacity: '6',
     luggage: '4 Bags',
     price: '₹25/km',
@@ -76,7 +79,7 @@ const Vehicles = () => {
               
               {/* Vehicle Image */}
               <div className="h-72 overflow-hidden relative">
-                <img src={vehicle.img} alt={vehicle.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                <img src={vehicle.img} alt={vehicle.name} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 will-change-transform" />
               </div>
               
               {/* Content Panel */}

@@ -5,7 +5,7 @@ import { Clock, MapPin, Gauge, ShieldCheck, Share2 } from 'lucide-react';
 const LiveTracking = () => {
   const [speed, setSpeed] = useState(44);
 
-  // Fluctuating real-time telemetry speedometer simulation
+  // Efficient real-time telemetry speedometer simulation with reduced interval churn
   useEffect(() => {
     const interval = setInterval(() => {
       setSpeed(prev => {
@@ -13,7 +13,7 @@ const LiveTracking = () => {
         const nextSpeed = prev + delta;
         return nextSpeed >= 41 && nextSpeed <= 48 ? nextSpeed : prev;
       });
-    }, 1200);
+    }, 2500);
     return () => clearInterval(interval);
   }, []);
 
@@ -45,8 +45,8 @@ const LiveTracking = () => {
               <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-8 relative z-10 border-b border-slate-100 pb-6">
                 <div className="flex items-center gap-4">
                   <div className="relative">
-                    <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&q=80" alt="Driver" className="w-16 h-16 rounded-full border-4 border-ottam-yellow object-cover shadow-md" />
-                    <div className="absolute -bottom-1 -right-1 bg-green-500 text-white p-1 rounded-full border-2 border-white shadow-sm animate-pulse">
+                    <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=200&q=75" alt="Driver" loading="lazy" decoding="async" className="w-16 h-16 rounded-full border-4 border-ottam-yellow object-cover shadow-md" />
+                    <div className="absolute -bottom-1 -right-1 bg-green-500 text-white p-1 rounded-full border-2 border-white shadow-sm">
                       <div className="w-1.5 h-1.5 rounded-full bg-white" />
                     </div>
                   </div>

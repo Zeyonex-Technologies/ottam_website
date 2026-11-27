@@ -9,7 +9,7 @@ const AppDownload = () => {
   useEffect(() => {
     const interval = setInterval(() => {
       setPhoneStep(prev => (prev + 1) % 3);
-    }, 4500);
+    }, 5500);
     return () => clearInterval(interval);
   }, []);
 

@@ -1,6 +1,7 @@
 import React from 'react';
 import { Globe, Mail, Phone, MessageCircle, Car } from 'lucide-react';
-import ottamLogo from '../assets/ottam 3.png';
+import { Link } from 'react-router-dom';
+import ottamLogo from '../assets/ottam_3-removebg-preview.png';
 
 const Footer = () => {
   return (
@@ -15,15 +16,12 @@ const Footer = () => {
 
         {/* The Highway Road */}
         <div className="absolute bottom-0 left-0 right-0 h-6 bg-gray-950 border-t border-gray-900 flex items-center overflow-hidden">
-          {/* Dashed Center lane markings */}
           <div className="w-full h-[1px] border-t border-dashed border-ottam-yellow/30 opacity-70" />
           
-          {/* Loop Taxi silhouette driving left-to-right */}
           <div className="absolute top-1/2 -translate-y-1/2 drive-right-anim text-ottam-yellow">
             <Car size={13} className="stroke-[2.5]" />
           </div>
 
-          {/* Loop Taxi silhouette driving right-to-left */}
           <div className="absolute top-1/2 -translate-y-1/2 drive-left-anim text-gray-700">
             <Car size={13} className="stroke-[2.5] scale-x-[-1]" />
           </div>
@@ -33,23 +31,26 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           
+          {/* Logo & About */}
           <div className="space-y-6">
             <div className="flex items-center gap-2">
-              <img 
-                src={ottamLogo}
-                alt="OTTAM Logo" 
-                className="h-[46px] w-auto object-contain" 
-              />
+              <Link to="/">
+                <img 
+                  src={ottamLogo}
+                  alt="OTTAM Logo" 
+                  className="h-[46px] w-auto object-contain" 
+                />
+              </Link>
             </div>
             <p className="text-gray-500 text-sm leading-relaxed font-semibold">
               Ride smarter, not harder. The premier ride-hailing service offering Autos, Taxis, and 7-Seaters with transparent pricing and live tracking.
             </p>
             <div className="flex space-x-3">
               {[
-                { icon: Globe, href: '#' },
-                { icon: Mail, href: '#' },
-                { icon: Phone, href: '#' },
-                { icon: MessageCircle, href: '#' }
+                { icon: Globe, href: 'https://ottam-ride.web.app/' },
+                { icon: Mail, href: 'mailto:support@ottam.in' },
+                { icon: Phone, href: 'tel:+918006882674' },
+                { icon: MessageCircle, href: '/contact' }
               ].map((item, index) => (
                 <a key={index} href={item.href} className="w-10 h-10 rounded-xl bg-gray-50 border border-gray-100 flex items-center justify-center text-gray-500 hover:bg-ottam-yellow hover:text-black transition-colors shadow-sm">
                   <item.icon size={16} className="stroke-[2.5]" />
@@ -58,30 +59,88 @@ const Footer = () => {
             </div>
           </div>
 
+          {/* Company Links */}
           <div>
             <h4 className="text-gray-900 font-extrabold mb-6 uppercase tracking-wider text-xs font-mono">Company</h4>
             <ul className="space-y-4">
-              {['About Us', 'Careers', 'Blog', 'Press'].map((txt) => (
-                <li key={txt}><a href="#" className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm">{txt}</a></li>
-              ))}
+              <li><Link to="/about" className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm">About Us</Link></li>
+              <li><Link to="/how-it-works" className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm">How It Works</Link></li>
+              <li><Link to="/drivers" className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm">Become a Driver</Link></li>
+              <li><Link to="/contact" className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm">Careers & Inquiries</Link></li>
             </ul>
           </div>
 
+          {/* Products & Services */}
           <div>
-            <h4 className="text-gray-900 font-extrabold mb-6 uppercase tracking-wider text-xs font-mono">Products</h4>
+            <h4 className="text-gray-900 font-extrabold mb-6 uppercase tracking-wider text-xs font-mono">Services</h4>
             <ul className="space-y-4">
-              {['Ride', 'Drive', 'Business', 'Airports'].map((txt) => (
-                <li key={txt}><a href="#" className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm">{txt}</a></li>
-              ))}
+              <li><Link to="/services" className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm">Ride Booking</Link></li>
+              <li><Link to="/drivers" className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm">Driver Partner</Link></li>
+              <li><Link to="/services" className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm">Fleet & Vehicles</Link></li>
+              <li><Link to="/how-it-works" className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm">Live Dispatch</Link></li>
             </ul>
           </div>
 
+          {/* Contact & Legal Links */}
           <div>
             <h4 className="text-gray-900 font-extrabold mb-6 uppercase tracking-wider text-xs font-mono">Contact & Legal</h4>
             <ul className="space-y-4">
-              {['Help Center', 'Terms of Service', 'Privacy Policy', 'Cookie Policy'].map((txt) => (
-                <li key={txt}><a href="#" className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm">{txt}</a></li>
-              ))}
+              <li>
+                <Link 
+                  to="/help-center" 
+                  className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm inline-block"
+                >
+                  Help Center
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  to="/faq" 
+                  className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm inline-block"
+                >
+                  FAQ
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  to="/terms-of-service?type=rider" 
+                  className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm inline-block"
+                >
+                  Customer Terms
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  to="/terms-of-service?type=driver" 
+                  className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm inline-block"
+                >
+                  Driver Partner Terms
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  to="/privacy-policy?type=rider" 
+                  className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm inline-block"
+                >
+                  Customer Privacy
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  to="/privacy-policy?type=driver" 
+                  className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm inline-block"
+                >
+                  Driver Partner Privacy
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  to="/cookie-policy" 
+                  className="text-gray-500 hover:text-ottam-yellow transition-colors font-extrabold text-sm inline-block"
+                >
+                  Cookie Policy
+                </Link>
+              </li>
             </ul>
           </div>
 
