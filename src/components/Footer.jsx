@@ -147,7 +147,10 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-gray-200 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-extrabold text-gray-400">
-          <p>&copy; {new Date().getFullYear()} Zeyonex Technologies LLP. All rights reserved.</p>
+          <div className="space-y-1 text-center md:text-left">
+            <p>OTTAM is a brand owned and operated by ZEYONEX TECHNOLOGIES LLP.</p>
+            <p>&copy; {new Date().getFullYear()} ZEYONEX TECHNOLOGIES LLP. All rights reserved.</p>
+          </div>
           <div className="flex space-x-4">
             <span>Made with <span className="text-ottam-yellow text-base animate-pulse">♥</span> for better rides</span>
           </div>
