@@ -4,7 +4,7 @@ import { ArrowRight, CheckCircle2, ChevronRight, Star, Plus, Shield, Navigation 
 
 const Hero = () => {
   const [activeTab, setActiveTab] = useState('auto');
-  const [pickup, setPickup] = useState('MG Road, Kochi');
+  const [pickup, setPickup] = useState('Perinthalmanna, Malappuram');
   const [drop, setDrop] = useState('');
 
   const bookingTabs = [
@@ -13,7 +13,7 @@ const Hero = () => {
     { id: 'outstation', label: 'Outstation', icon: '🛣️' },
   ];
 
-  const quickPicks = ['Kochi Airport (COK)', 'Lulu Mall', 'Ernakulam South Station', 'Infopark Phase 1'];
+  const quickPicks = ['Calicut Airport (CCJ)', 'KIMS Al Shifa', 'Angadipuram Station', 'Manjeri'];
 
   // Left side animations
   const fadeUpVariants = {
@@ -213,7 +213,7 @@ const Hero = () => {
               <div className="flex gap-2 items-center">
                 <p className="text-[11px] font-bold text-slate-800">Live Kerala Network</p>
                 <div className="w-[1px] h-3 bg-slate-200"></div>
-                <p className="text-[10px] text-slate-500 font-semibold tracking-wide">Kochi • TVM • Kozhikode</p>
+                <p className="text-[10px] text-slate-500 font-semibold tracking-wide">Perinthalmanna • Kozhikode • Kochi</p>
               </div>
             </motion.div>
 
@@ -230,12 +230,12 @@ const Hero = () => {
 
             {/* Pickup Label */}
             <div className="absolute left-[10%] bottom-[20%] lg:left-[5%] lg:bottom-[28%] bg-[#1a1a1a] text-white text-[11px] font-bold px-3 py-1.5 rounded-full shadow-lg pointer-events-none transform -translate-y-full mb-4 z-10 whitespace-nowrap">
-              Pickup: MG Road
+              Pickup: Perinthalmanna
             </div>
 
             {/* Drop Label */}
             <div className="absolute right-[5%] top-[25%] lg:right-[10%] lg:top-[25%] bg-white border border-slate-200 text-slate-800 text-[11px] font-bold px-3 py-1.5 rounded-full shadow-lg pointer-events-none transform -translate-y-full mb-4 z-10 whitespace-nowrap">
-              Drop: Infopark
+              Drop: Calicut Airport
             </div>
 
             {/* Fastest Pickup Card */}
@@ -323,7 +323,7 @@ const Hero = () => {
                 </div>
                 <input 
                   type="text" 
-                  placeholder="Where to? (e.g. Infopark, Airport)" 
+                  placeholder="Where to? (e.g. Calicut Airport, Manjeri)" 
                   value={drop}
                   onChange={(e) => setDrop(e.target.value)}
                   className="w-full bg-transparent border-0 py-3.5 px-3 text-[14px] font-bold text-slate-900 placeholder-slate-400 focus:ring-0 outline-none"

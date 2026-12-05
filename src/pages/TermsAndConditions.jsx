@@ -53,11 +53,10 @@ const TermsAndConditions = () => {
           <div className="mt-8 pt-6 border-t border-gray-100 flex flex-col sm:flex-row gap-3">
             <button
               onClick={() => handleTabChange('rider')}
-              className={`flex-1 flex items-center justify-center gap-2.5 py-3.5 px-6 rounded-2xl font-bold text-sm transition-all cursor-pointer ${
-                activeTab === 'rider'
+              className={`flex-1 flex items-center justify-center gap-2.5 py-3.5 px-6 rounded-2xl font-bold text-sm transition-all cursor-pointer ${activeTab === 'rider'
                   ? 'bg-black text-ottam-yellow shadow-lg shadow-black/10'
                   : 'bg-gray-100 text-gray-600 hover:bg-gray-200/70 hover:text-gray-900'
-              }`}
+                }`}
             >
               <UserCheck size={18} />
               <span>Customer / Rider Terms</span>
@@ -65,11 +64,10 @@ const TermsAndConditions = () => {
 
             <button
               onClick={() => handleTabChange('driver')}
-              className={`flex-1 flex items-center justify-center gap-2.5 py-3.5 px-6 rounded-2xl font-bold text-sm transition-all cursor-pointer ${
-                activeTab === 'driver'
+              className={`flex-1 flex items-center justify-center gap-2.5 py-3.5 px-6 rounded-2xl font-bold text-sm transition-all cursor-pointer ${activeTab === 'driver'
                   ? 'bg-black text-ottam-yellow shadow-lg shadow-black/10'
                   : 'bg-gray-100 text-gray-600 hover:bg-gray-200/70 hover:text-gray-900'
-              }`}
+                }`}
             >
               <Car size={18} />
               <span>Driver Partner Terms</span>
@@ -249,7 +247,7 @@ const TermsAndConditions = () => {
             </h2>
             <div className="bg-gray-50 border border-gray-200 rounded-2xl p-5 text-sm space-y-1.5">
               <p className="font-bold text-gray-900">Zeyonex Technologies LLP - Legal & Compliance</p>
-              <p>Email: <a href="mailto:legal@ottam.in" className="text-amber-600 font-semibold hover:underline">legal@ottam.in</a> / <a href="mailto:support@ottam.in" className="text-amber-600 font-semibold hover:underline">support@ottam.in</a></p>
+              <p>Email: <a href="mailto:legal@ottam.app" className="text-amber-600 font-semibold hover:underline">legal@ottam.app</a> / <a href="mailto:support@ottam.app" className="text-amber-600 font-semibold hover:underline">support@ottam.app</a></p>
               <p>Helpline: +91 800-OTTAM-RIDE</p>
             </div>
           </section>

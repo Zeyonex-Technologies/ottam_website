@@ -4,26 +4,26 @@ import { Star, MessageSquare } from 'lucide-react';
 
 const testimonials = [
   {
-    name: 'Priya Sharma',
-    role: 'Daily Commuter',
+    name: 'Aswathy Nair',
+    role: 'Daily Commuter, Kochi',
     content: 'OTTAM has completely changed my daily commute. The app is super fast, and the drivers are always polite. The flat pricing is a game-changer.',
-    img: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=75',
+    img: 'https://ui-avatars.com/api/?name=Aswathy+Nair&background=ffc000&color=000000&bold=true&size=128',
     rating: 5,
     rotate: -1.5
   },
   {
-    name: 'Rahul Verma',
-    role: 'Business Traveler',
-    content: 'I frequently use the 7-Seater option for my team. The vehicles are always clean, and the live tracking helps us coordinate perfectly. Highly recommended!',
-    img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=75',
+    name: 'Arjun Menon',
+    role: 'IT Professional, Kozhikode',
+    content: 'I frequently use the 7-Seater option for my family and team. The vehicles are always clean, and the live tracking helps us coordinate perfectly. Highly recommended!',
+    img: 'https://ui-avatars.com/api/?name=Arjun+Menon&background=1a1a1a&color=ffc000&bold=true&size=128',
     rating: 5,
     rotate: 1
   },
   {
-    name: 'Anjali Desai',
-    role: 'Student',
-    content: 'The auto booking feature is what I use the most. It\'s affordable and the drivers arrive within minutes. OTTAM is the most reliable app out there.',
-    img: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=75',
+    name: 'Fathima Shahana',
+    role: 'College Student, Thrissur',
+    content: 'The auto booking feature is what I use the most. It\'s affordable and the drivers arrive within minutes. OTTAM is the most reliable app in Kerala.',
+    img: 'https://ui-avatars.com/api/?name=Fathima+Shahana&background=ffc000&color=000000&bold=true&size=128',
     rating: 5,
     rotate: -1
   }

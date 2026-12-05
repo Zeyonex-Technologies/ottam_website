@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { CalendarClock, Banknote, Headset, ArrowRight } from 'lucide-react';
+import taxiImg from '../assets/taxi.jpg';
 
 const DriverPartner = () => {
   return (
@@ -63,8 +64,10 @@ const DriverPartner = () => {
               >
                 {/* Driver image */}
                 <img 
-                  src="https://images.unsplash.com/photo-1549317336-206569e8475c?auto=format&fit=crop&q=80" 
-                  alt="Driver" 
+                  src={taxiImg} 
+                  alt="OTTAM Driver Partner Taxi" 
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover rounded-l-[2rem] shadow-[-10px_0_30px_rgba(0,0,0,0.15)] border-l-4 border-black/10" 
                 />
                 

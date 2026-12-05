@@ -38,7 +38,7 @@ const Footer = () => {
                 <img 
                   src={ottamLogo}
                   alt="OTTAM Logo" 
-                  className="h-[46px] w-auto object-contain" 
+                  className="h-24 md:h-28 w-auto object-contain" 
                 />
               </Link>
             </div>
@@ -47,9 +47,9 @@ const Footer = () => {
             </p>
             <div className="flex space-x-3">
               {[
-                { icon: Globe, href: 'https://ottam-ride.web.app/' },
-                { icon: Mail, href: 'mailto:support@ottam.in' },
-                { icon: Phone, href: 'tel:+918006882674' },
+                { icon: Globe, href: 'https://ottam.app/' },
+                { icon: Mail, href: 'mailto:support@ottam.app' },
+                { icon: Phone, href: 'tel:+919895645675' },
                 { icon: MessageCircle, href: '/contact' }
               ].map((item, index) => (
                 <a key={index} href={item.href} className="w-10 h-10 rounded-xl bg-gray-50 border border-gray-100 flex items-center justify-center text-gray-500 hover:bg-ottam-yellow hover:text-black transition-colors shadow-sm">

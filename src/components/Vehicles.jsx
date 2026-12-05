@@ -70,9 +70,7 @@ const Vehicles = () => {
               transition={{ duration: 0.6, delay: index * 0.15 }}
               onMouseEnter={() => setHoveredIndex(index)}
               onMouseLeave={() => setHoveredIndex(null)}
-              className={`group bg-white rounded-[2.5rem] overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 relative border border-slate-200/60 cursor-pointer ${
-                hoveredIndex === index ? 'engine-rumble' : ''
-              }`}
+              className="group bg-white rounded-[2.5rem] overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 relative border border-slate-200/60 cursor-pointer"
             >
               {/* Card visual shading */}
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/40 to-transparent z-10 pointer-events-none" />

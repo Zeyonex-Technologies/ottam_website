@@ -41,18 +41,18 @@ const HelpCenter = () => {
 
         {/* Quick Contact Options */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10">
-          <a href="mailto:support@ottam.in" className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm hover:border-ottam-yellow hover:shadow-md transition-all group">
+          <a href="mailto:support@ottam.app" className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm hover:border-ottam-yellow hover:shadow-md transition-all group">
             <div className="w-12 h-12 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-700 mb-4 group-hover:bg-ottam-yellow group-hover:text-black transition-colors">
               <Mail size={20} />
             </div>
             <h3 className="font-bold text-gray-900 text-base mb-1">Email Support</h3>
             <p className="text-xs text-gray-500 mb-3">Response within 2 hours</p>
             <span className="text-amber-600 text-xs font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-              support@ottam.in <ChevronRight size={14} />
+              support@ottam.app <ChevronRight size={14} />
             </span>
           </a>
 
-          <a href="tel:+918006882674" className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm hover:border-ottam-yellow hover:shadow-md transition-all group">
+          <a href="tel:+919895645675" className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm hover:border-ottam-yellow hover:shadow-md transition-all group">
             <div className="w-12 h-12 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-700 mb-4 group-hover:bg-ottam-yellow group-hover:text-black transition-colors">
               <Phone size={20} />
             </div>
