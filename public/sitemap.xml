@@ -1,57 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ottam-ride.web.app/</loc>
+    <loc>https://www.ottam.app/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ottam-ride.web.app/services</loc>
+    <loc>https://www.ottam.app/services</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://ottam-ride.web.app/how-it-works</loc>
+    <loc>https://www.ottam.app/how-it-works</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ottam-ride.web.app/drivers</loc>
+    <loc>https://www.ottam.app/drivers</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://ottam-ride.web.app/about</loc>
+    <loc>https://www.ottam.app/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ottam-ride.web.app/contact</loc>
+    <loc>https://www.ottam.app/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ottam-ride.web.app/faq</loc>
+    <loc>https://www.ottam.app/faq</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ottam-ride.web.app/help-center</loc>
+    <loc>https://www.ottam.app/help-center</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ottam-ride.web.app/privacy-policy</loc>
+    <loc>https://www.ottam.app/privacy-policy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://ottam-ride.web.app/terms-of-service</loc>
+    <loc>https://www.ottam.app/terms-of-service</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://ottam-ride.web.app/cookie-policy</loc>
+    <loc>https://www.ottam.app/cookie-policy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>

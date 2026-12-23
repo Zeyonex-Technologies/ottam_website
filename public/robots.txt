@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ottam-ride.web.app/sitemap.xml
+Sitemap: https://www.ottam.app/sitemap.xml

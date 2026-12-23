@@ -1,5 +1,7 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { motion, useInView, animate } from 'framer-motion';
+import { doc, getDoc } from 'firebase/firestore';
+import { db } from '../firebase';
 
 const OdometerCounter = ({ value, duration = 2 }) => {
   const [count, setCount] = useState(0);
@@ -78,7 +80,7 @@ const SpeedometerDial = ({ percent }) => {
   );
 };
 
-const stats = [
+const defaultStats = [
   { value: '10K+', label: 'Rides Completed', percent: 85 },
   { value: '2K+', label: 'Driver Partners', percent: 70 },
   { value: '50+', label: 'Cities Covered', percent: 55 },
@@ -86,6 +88,37 @@ const stats = [
 ];
 
 const TrustStats = () => {
+  const [stats, setStats] = useState(defaultStats);
+
+  useEffect(() => {
+    let isMounted = true;
+    const fetchStats = async () => {
+      if (!db) return;
+      try {
+        const snap = await getDoc(doc(db, 'settings', 'settings'));
+        if (snap.exists() && isMounted) {
+          const data = snap.data();
+          setStats((prev) =>
+            prev.map((stat) => {
+              if (stat.label === 'Rides Completed' && data.rideCompleated !== undefined) {
+                return { ...stat, value: `${data.rideCompleated}+` };
+              }
+              if (stat.label === 'Driver Partners' && data.drivers !== undefined) {
+                return { ...stat, value: `${data.drivers}+` };
+              }
+              return stat;
+            })
+          );
+        }
+      } catch (err) {
+        console.error('Failed to fetch TrustStats from Firestore:', err);
+      }
+    };
+    fetchStats();
+    return () => {
+      isMounted = false;
+    };
+  }, []);
   return (
     <section className="py-20 relative overflow-hidden bg-gradient-to-b from-slate-50 to-white border-y border-slate-200/60">
       {/* Decorative tire tracks in the section background */}

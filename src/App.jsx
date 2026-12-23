@@ -73,7 +73,7 @@ const ScrollToTop = () => {
     const descEl = document.querySelector('meta[name="description"]');
     if (descEl) descEl.setAttribute('content', meta.description);
     const canonicalEl = document.querySelector('link[rel="canonical"]');
-    if (canonicalEl) canonicalEl.setAttribute('href', `https://ottam-ride.web.app${pathname === '/' ? '/' : pathname}`);
+    if (canonicalEl) canonicalEl.setAttribute('href', `https://www.ottam.app${pathname === '/' ? '/' : pathname}`);
   }, [pathname]);
   return null;
 };

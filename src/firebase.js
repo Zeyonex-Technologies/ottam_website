@@ -15,14 +15,25 @@ const firebaseConfig = {
   measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
 };
 
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
+// Initialize Firebase safely so missing env vars never crash the app
+let app = null;
+let auth = null;
+let db = null;
+let rtdb = null;
+let storage = null;
+let analytics = null;
 
-// Initialize Firebase services
-const auth = getAuth(app);
-const db = getFirestore(app);
-const rtdb = getDatabase(app);
-const storage = getStorage(app);
-const analytics = typeof window !== 'undefined' ? getAnalytics(app) : null;
+try {
+  if (firebaseConfig.apiKey && firebaseConfig.projectId) {
+    app = initializeApp(firebaseConfig);
+    auth = getAuth(app);
+    db = getFirestore(app);
+    rtdb = getDatabase(app);
+    storage = getStorage(app);
+    analytics = typeof window !== 'undefined' ? getAnalytics(app) : null;
+  }
+} catch (error) {
+  console.warn('Firebase initialization skipped or failed:', error);
+}
 
 export { app, auth, db, rtdb, storage, analytics };
